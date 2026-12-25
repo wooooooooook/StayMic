@@ -14,10 +14,10 @@ The installed app is called **iPhone Mic Connect**.
 
 ## Install
 
-Download this repository, open Terminal in its folder, and run:
+Open Terminal and run:
 
 ```bash
-bash install-iphone-mic.sh
+curl -fsSL https://raw.githubusercontent.com/wooooooooook/StayMic/main/install-iphone-mic.sh | bash
 ```
 
 The script builds the app on your Mac and puts it in `~/Applications`. No administrator password is needed. When macOS asks for microphone access, click **Allow**.
