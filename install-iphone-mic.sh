@@ -5,7 +5,7 @@ set -euo pipefail
 
 APP_NAME="iPhoneMicKeeper"
 # 디스크의 파일 이름은 고정이고, Finder에는 시스템 언어에 맞는 이름이 표시됩니다.
-APP="$HOME/Applications/iPhone Mic Connect.app"
+APP="$HOME/Applications/macOS iPhone Mic Keeper.app"
 
 # 시스템 언어 목록에서 지원하는 첫 언어를 고릅니다. 없으면 영어입니다.
 UI_LANG="en"
@@ -369,8 +369,8 @@ cat > "$WORK/Info.plist" <<'PLIST'
   <key>CFBundleDevelopmentRegion</key><string>en</string>
   <key>LSHasLocalizedDisplayName</key><true/>
   <key>CFBundleIdentifier</key><string>local.iphonemickeeper</string>
-  <key>CFBundleName</key><string>iPhone Mic Connect</string>
-  <key>CFBundleDisplayName</key><string>iPhone Mic Connect</string>
+  <key>CFBundleName</key><string>macOS iPhone Mic Keeper</string>
+  <key>CFBundleDisplayName</key><string>macOS iPhone Mic Keeper</string>
   <key>CFBundleExecutable</key><string>iPhoneMicKeeper</string>
   <key>CFBundlePackageType</key><string>APPL</string>
   <key>CFBundleShortVersionString</key><string>1.0</string>
@@ -384,8 +384,8 @@ PLIST
 
 mkdir -p "$WORK/en.lproj"
 cat > "$WORK/en.lproj/InfoPlist.strings" <<'STRINGS'
-"CFBundleName" = "iPhone Mic Connect";
-"CFBundleDisplayName" = "iPhone Mic Connect";
+"CFBundleName" = "macOS iPhone Mic Keeper";
+"CFBundleDisplayName" = "macOS iPhone Mic Keeper";
 "NSMicrophoneUsageDescription" = "Used to keep the iPhone microphone connected. Audio is never saved.";
 STRINGS
 cat > "$WORK/en.lproj/Localizable.strings" <<'STRINGS'
@@ -441,7 +441,7 @@ xcrun swiftc -swift-version 5 -O "$WORK/main.swift" -o "$WORK/$APP_NAME"
 
 pkill -x "$APP_NAME" 2>/dev/null && sleep 1 || true
 # 새로 설치하면서 예전 이름으로 설치된 앱도 정리합니다.
-rm -rf "$APP" "$HOME/Applications/iPhoneMicKeeper.app" "$HOME/Applications/아이폰 마이크 연결.app"
+rm -rf "$APP" "$HOME/Applications/iPhone Mic Connect.app" "$HOME/Applications/iPhoneMicKeeper.app" "$HOME/Applications/아이폰 마이크 연결.app"
 mkdir -p "$APP/Contents/MacOS" "$APP/Contents/Resources"
 cp "$WORK/$APP_NAME" "$APP/Contents/MacOS/$APP_NAME"
 cp "$WORK/Info.plist" "$APP/Contents/Info.plist"

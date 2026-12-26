@@ -1,8 +1,8 @@
-# Stay iPhone Mic
+# macOS iPhone Mic Keeper
 
 A small macOS menu bar app that keeps your iPhone connected as your Mac's microphone.
 
-macOS connects to the iPhone microphone only while an app is using it. If you use push-to-talk dictation, the iPhone reconnects and chimes every time you press the button. Stay iPhone Mic keeps the connection open, so you hear the chime once and dictation is ready right away.
+macOS connects to the iPhone microphone only while an app is using it. If you use push-to-talk dictation, the iPhone reconnects and chimes every time you press the button. macOS iPhone Mic Keeper keeps the connection open, so you hear the chime once and dictation is ready right away.
 
 It helps when you:
 
@@ -10,14 +10,12 @@ It helps when you:
 - need to speak quietly, holding the iPhone close to your mouth
 - dictate in short bursts all day
 
-The installed app is called **iPhone Mic Connect**.
-
 ## Install
 
 Open Terminal and run:
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/wooooooooook/stay-iphone-mic/main/install-iphone-mic.sh | bash
+curl -fsSL https://raw.githubusercontent.com/wooooooooook/macos-iphone-mic-keeper/main/install-iphone-mic.sh | bash
 ```
 
 The script builds the app on your Mac and puts it in `~/Applications`. No administrator password is needed. When macOS asks for microphone access, click **Allow**.
@@ -43,7 +41,7 @@ If your previous microphone is no longer available, the app switches to the buil
 
 ## Use
 
-1. Open **iPhone Mic Connect** from Spotlight.
+1. Open **macOS iPhone Mic Keeper** from Spotlight.
 2. Click the microphone icon in the menu bar and check that it says **Connected**.
 3. In your dictation app, choose the system default microphone.
 4. When you're done, choose **Quit** from the menu.
@@ -77,9 +75,9 @@ The app and installer follow your system language: English, Korean, or Japanese.
 Quit the app, then run:
 
 ```bash
-rm -rf ~/Applications/"iPhone Mic Connect.app"
-defaults delete local.iphonemickeeper
 tccutil reset Microphone local.iphonemickeeper
+defaults delete local.iphonemickeeper
+rm -rf ~/Applications/"macOS iPhone Mic Keeper.app"
 ```
 
 ## License
@@ -88,7 +86,7 @@ MIT License
 
 ## Author
 
-[![Contributors](https://contrib.rocks/image?repo=wooooooooook/stay-iphone-mic)](https://github.com/wooooooooook/stay-iphone-mic/graphs/contributors)
+[![Contributors](https://contrib.rocks/image?repo=wooooooooook/macos-iphone-mic-keeper)](https://github.com/wooooooooook/macos-iphone-mic-keeper/graphs/contributors)
 
 ## Support
 
