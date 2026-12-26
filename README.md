@@ -1,8 +1,8 @@
-# StayMic
+# Stay iPhone Mic
 
 A small macOS menu bar app that keeps your iPhone connected as your Mac's microphone.
 
-macOS connects to the iPhone microphone only while an app is using it. If you use push-to-talk dictation, the iPhone reconnects and chimes every time you press the button. StayMic keeps the connection open, so you hear the chime once and dictation is ready right away.
+macOS connects to the iPhone microphone only while an app is using it. If you use push-to-talk dictation, the iPhone reconnects and chimes every time you press the button. Stay iPhone Mic keeps the connection open, so you hear the chime once and dictation is ready right away.
 
 It helps when you:
 
@@ -17,7 +17,7 @@ The installed app is called **iPhone Mic Connect**.
 Open Terminal and run:
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/wooooooooook/StayMic/main/install-iphone-mic.sh | bash
+curl -fsSL https://raw.githubusercontent.com/wooooooooook/stay-iphone-mic/main/install-iphone-mic.sh | bash
 ```
 
 The script builds the app on your Mac and puts it in `~/Applications`. No administrator password is needed. When macOS asks for microphone access, click **Allow**.
@@ -88,7 +88,7 @@ MIT License
 
 ## Author
 
-[![Contributors](https://contrib.rocks/image?repo=wooooooooook/StayMic)](https://github.com/wooooooooook/StayMic/graphs/contributors)
+[![Contributors](https://contrib.rocks/image?repo=wooooooooook/stay-iphone-mic)](https://github.com/wooooooooook/stay-iphone-mic/graphs/contributors)
 
 ## Support
 
